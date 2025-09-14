@@ -1,0 +1,14 @@
+[
+    {
+        "type": "Stagiaire",
+        "nom": "khalid",
+        "prenom": "ftaita",
+        "groupe": "dev101"
+    },
+    {
+        "type": "Stagiaire",
+        "nom": "sami",
+        "prenom": "ftaita",
+        "groupe": "dev101"
+    }
+]
